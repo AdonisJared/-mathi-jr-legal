@@ -1,1 +1,85 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Guía de moderación · VERIDEX</title><link rel="stylesheet" href="theme.css"></head><body><div class="wrap"><header><a class="brand" href="https://mathijr.up.railway.app/">VERIDEX</a><a class="btn" href="guide.html">Guía</a></header><article class="doc"><div class="tag">REBIRTH / 17 de diciembre de 2026</div><h1>Guía de moderación</h1><h2>36.0.0 — REBIRTH</h2><p>El propietario entra al panel, abre Settings, elige un canal privado de alertas y activa VERIDEX. El modo inicial de AutoMod es simulate. Revisa los resultados en Threat Intelligence antes de permitir borrados. Prueba los cambios en un espacio aislado.</p><h2>Medidas disciplinarias</h2><p>/warn registra una advertencia. /unwarn retira una por su ID y /clearwarnings retira las activas. /mute y /timeout restringen la comunicación con el timeout nativo de Discord durante un máximo de 28 días. /unmute lo levanta. /kick expulsa. /ban admite una duración opcional y /unban necesita el ID del usuario. /softban aplica un baneo breve para eliminar hasta 24 horas de mensajes y luego intenta levantarlo. Verifica el resultado antes de repetir la acción.</p><h2>Canales</h2><p>/purge elimina hasta 100 mensajes recientes. /slowmode configura el intervalo en segundos y acepta 0 para desactivar. /lock limita el envío para el rol general. Los permisos específicos de otros roles pueden prevalecer. /unlock restaura el valor registrado si sigue vigente.</p><h2>Seguimiento</h2><p>/history consulta el historial de un usuario. /case consulta un expediente. /help abre esta guía. Las medidas críticas requieren confirmación. Si el propietario activa la segunda aprobación, otro moderador autorizado debe revisar la solicitud desde el panel.</p><h2>Reportar y apelar</h2><p>Usa /report para reportar un usuario y adjuntar evidencia, o Reportar mensaje en el menú contextual. Para una apelación usa /appeal o el enlace de revisión recibido por mensaje directo. Una persona sin conflicto debe asumir la revisión y justificar su decisión. Los adjuntos se referencian mediante enlaces de Discord que pueden caducar.</p><h2>Funciones condicionadas</h2><p>La IA solo analiza texto autorizado cuando hay un proveedor configurado. AEGIX requiere configuración en los dos servicios. RB3 Guard solo permite consultar instalación y permisos. Los filtros de adjuntos, enlaces y contenido son heurísticos. No certifican la seguridad de un archivo.</p><h2>Registro de cambios</h2><p>La versión 36.0.0 introduce configuración independiente por servidor, expedientes exportables, apelaciones, auditoría y un panel adaptable. El historial de versiones anteriores queda archivado de forma independiente.</p><h2>Contacto</h2><p><a href="mailto:MathiJRdeveloper@gmail.com">Escribir al equipo del proyecto</a></p></article><footer><a href="privacy.html">Privacidad</a><a href="terms.html">Términos</a><a href="https://mathijr.up.railway.app/">Dashboard</a></footer></div></body></html>
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>VERIDEX — REBIRTH</title>
+    <meta
+      name="description"
+      content="Moderación de Discord con expedientes, reportes y apelaciones. La justicia no tiene favoritos."
+    />
+    <meta name="theme-color" content="#080808" />
+    <link rel="icon" href="avatar.webp" />
+    <link rel="stylesheet" href="theme.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="brand" href="index.html"
+          ><svg viewBox="0 0 40 36" aria-hidden="true">
+            <path fill="#e60012" d="M0 2h10l10 18L30 2h10L20 36z" />
+            <path fill="#fff" d="M15 2h10l-5 10z" /></svg
+          >VERIDEX</a
+        >
+        <div class="inline">
+          <a class="quiet wide" href="guide.html">Comandos</a
+          ><a class="btn" href="https://mathijr.up.railway.app/">Dashboard ↗</a>
+        </div>
+      </header>
+      <main>
+        <section class="hero">
+          <article>
+            <div class="tag">Intelligent Moderation System</div>
+            <h1>La justicia no<br />tiene favoritos<em>.</em></h1>
+            <p>Moderación. Inteligencia. Justicia.</p>
+            <div class="inline">
+              <a
+                class="btn primary"
+                href="https://discord.com/oauth2/authorize?client_id=1556115468568231987&amp;scope=bot+applications.commands&amp;permissions=84992&amp;integration_type=0"
+                >Añadir a Discord ↗</a
+              ><a class="btn" href="guide.html">Ver comandos</a>
+            </div>
+          </article>
+        </section>
+        <section class="features">
+          <article>
+            <span>01 /</span>
+            <h2>Moderación</h2>
+            <p class="sub">
+              El propietario activa VERIDEX desde Settings y elige los permisos
+              que necesita su comunidad. La instalación inicial no solicita
+              Administrador.
+            </p>
+          </article>
+          <article>
+            <span>02 /</span>
+            <h2>Inteligencia</h2>
+            <p class="sub">
+              Prueba los filtros en simulación. Revisa los motivos de cada
+              alerta antes de permitir que el bot retire mensajes.
+            </p>
+          </article>
+          <article>
+            <span>03 /</span>
+            <h2>Justicia</h2>
+            <p class="sub">
+              Para solicitar una revisión independiente, usa tu cuenta de
+              Discord y el identificador del expediente.
+            </p>
+            <a class="btn" href="https://mathijr.up.railway.app/appeal"
+              >Presentar apelación</a
+            >
+          </article>
+        </section>
+      </main>
+      <footer>
+        <span>VERIDEX · 36.0.0 — REBIRTH</span>
+        <div class="inline">
+          <a href="guide.html">Guía</a><a href="privacy.html">Privacidad</a
+          ><a href="terms.html">Términos</a
+          ><a href="mailto:MathiJRdeveloper@gmail.com">Soporte</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
